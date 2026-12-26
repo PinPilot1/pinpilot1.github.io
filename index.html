@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>One Phone Party – viral party games on one phone</title>
+<meta name="description" content="Party games for one phone. Type your names once and pass it around.">
+<meta property="og:title" content="One Phone Party">
+<meta property="og:description" content="One phone. Everyone plays.">
+<meta property="og:image" content="https://pinpilot1.github.io/icon.png">
+<meta name="theme-color" content="#FF6B57">
+<link rel="icon" href="favicon.png">
+<style>
+  @font-face { font-family: "Nunito Black"; src: url(nunito-black.woff2) format("woff2"); font-display: swap; }
+  * { box-sizing: border-box; margin: 0; }
+  body { min-height: 100vh; min-height: 100svh; display: flex; flex-direction: column; color: #17171A; background: #FF6B57;
+    font: 900 18px/1.35 "Nunito Black", system-ui, sans-serif; overflow-x: hidden; position: relative; }
+  .rays { position: absolute; inset: 0; overflow: hidden; z-index: -1; }
+  .rays::before { content: ""; position: absolute; left: 50%; top: 260px; width: 4000px; height: 4000px; margin: -2000px;
+    background: repeating-conic-gradient(#FF8A7A 0 15deg, transparent 15deg 30deg); animation: turn 120s linear infinite; }
+  @keyframes turn { to { transform: rotate(1turn); } }
+  header { text-align: center; padding: clamp(36px, 7vh, 72px) 20px 34px; }
+  .icon { width: 116px; height: 116px; border-radius: 27px; box-shadow: 0 8px 0 #17171A26; }
+  h1 { margin: 20px 0 8px; font-size: clamp(40px, 11vw, 76px); line-height: 1; letter-spacing: -.035em; }
+  header p { font-size: clamp(18px, 4.6vw, 23px); }
+  .get { display: inline-block; margin-top: 24px; padding: 17px 30px; border-radius: 20px; background: #17171A; color: #fff;
+    font-size: 20px; text-decoration: none; box-shadow: 0 6px 0 #00000038; transition: transform .1s; }
+  .get:active { transform: translateY(4px); }
+  a:focus-visible, .shots:focus-visible { outline: 4px solid #fff; outline-offset: 3px; }
+  .shots { display: flex; gap: 16px; padding: 6px max(20px, calc(50vw - 560px)) 30px; overflow-x: auto; scroll-snap-type: x proximity; scrollbar-width: none; }
+  .shots::-webkit-scrollbar { display: none; }
+  .shots img { flex: none; width: min(64vw, 262px); height: auto; border-radius: 26px; border: 4px solid #17171A; scroll-snap-align: center; }
+  footer { margin-top: auto; padding: 18px 20px 28px; text-align: center; font-size: 16px; }
+  footer a { color: inherit; display: inline-block; padding: 10px; }
+  @media (prefers-reduced-motion: reduce) { .rays::before { animation: none; } }
+</style>
+</head>
+<body>
+<div class="rays" aria-hidden="true"></div>
+<header>
+  <img class="icon" src="icon.png" width="116" height="116" alt="">
+  <h1>One Phone Party</h1>
+  <p>One phone. Everyone plays.</p>
+  <a class="get" href="https://apps.apple.com/app/id6813978790">Get it on the App Store</a>
+</header>
+<main class="shots" tabindex="0" aria-label="Pictures from the app">
+  <img src="shot-1.webp" width="600" height="1304" alt="The start page with all the games">
+  <img src="shot-2.webp" width="600" height="1304" alt="$20 Draft">
+  <img src="shot-3.webp" width="600" height="1304" alt="Imposter">
+  <img src="shot-4.webp" width="600" height="1304" alt="Mind Meter">
+  <img src="shot-5.webp" width="600" height="1304" alt="Blind Rank">
+  <img src="shot-6.webp" width="600" height="1304" alt="Red Flag">
+  <img src="shot-7.webp" width="600" height="1304" alt="Pass It On">
+  <img src="shot-8.webp" width="600" height="1304" alt="The wheel that picks a game">
+</main>
+<footer><a href="privacy.html">Privacy policy</a></footer>
+</body>
+</html>
